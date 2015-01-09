@@ -1,0 +1,3 @@
+Words to Describe Me.
+
+Artistic, Creative, Whimsical, Curious, Thoughtful, Introverted, Driven, Intrigued, Perceptive, Calm, Stable, Comical, Determined, Successful, Busy, Imaginative, Decisive, Organized, Organizer, Leader, Observant, Crafty, Good-Natured, Specialist, Techie, Composed, Simple, Clean, Trustworthy, Helpful, Friendly, Reverent, Quite, Contemplative, Healthy, Logical, Inspired, Adventurous, Outdoorsy, Thrill-Seeker, Reflective.
